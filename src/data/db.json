@@ -1,0 +1,498 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Bluetooth Headphones",
+      "description": "High-quality over-ear wireless headphones with noise cancellation and 30 hours battery life.",
+      "price": 79.99,
+      "discount": 20,
+      "final_price": 63.99,
+      "rating": 4.5,
+      "in_stock": true,
+      "category": "Electronics",
+      "image_url": "https://picsum.photos/seed/headphones/800/600",
+      "image_alt": "Wireless Bluetooth Headphones",
+      "similar_products": [
+        "Noise Cancelling Earbuds",
+        "Wireless Sports Headphones",
+        "Over-Ear Studio Headphones"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Smartwatch Series 5",
+      "description": "Stylish smartwatch with heart-rate monitor, GPS tracking, and water resistance up to 50m.",
+      "price": 199.99,
+      "discount": 0,
+      "final_price": 199.99,
+      "rating": 4.2,
+      "in_stock": false,
+      "category": "Electronics",
+      "image_url": "https://picsum.photos/seed/smartwatch/800/600",
+      "image_alt": "Smartwatch Series 5",
+      "similar_products": [
+        "Smartwatch Lite Edition",
+        "Fitness Tracker Band",
+        "Smartwatch Pro Series"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "4K Ultra HD Smart TV 55-inch",
+      "description": "55-inch Smart TV with 4K Ultra HD resolution, HDR10+, and built-in streaming apps.",
+      "price": 599.99,
+      "discount": 15,
+      "final_price": 509.99,
+      "rating": 4.7,
+      "in_stock": true,
+      "category": "Electronics",
+      "image_url": "https://picsum.photos/seed/smarttv/800/600",
+      "image_alt": "4K Ultra HD Smart TV 55-inch",
+      "similar_products": [
+        "4K Ultra HD Smart TV 50-inch",
+        "65-inch OLED Smart TV",
+        "55-inch QLED Smart TV"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Gaming Laptop X15",
+      "description": "Powerful gaming laptop with Intel i7, 16GB RAM, RTX 3060, and 512GB SSD.",
+      "price": 1299.99,
+      "discount": 10,
+      "final_price": 1169.99,
+      "rating": 4.6,
+      "in_stock": true,
+      "category": "Computers",
+      "image_url": "https://picsum.photos/seed/laptop/800/600",
+      "image_alt": "Gaming Laptop X15",
+      "similar_products": [
+        "Gaming Laptop Y17",
+        "Gaming Desktop Pro",
+        "Slim Gaming Laptop Z14"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Men's Running Shoes",
+      "description": "Lightweight and comfortable running shoes with breathable mesh design.",
+      "price": 59.99,
+      "discount": 5,
+      "final_price": 56.99,
+      "rating": 4.1,
+      "in_stock": false,
+      "category": "Sportswear",
+      "image_url": "https://picsum.photos/seed/runningshoes/800/600",
+      "image_alt": "Men's Running Shoes",
+      "similar_products": [
+        "Trail Running Shoes",
+        "Casual Sneakers",
+        "Men's Training Shoes"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Women's Leather Handbag",
+      "description": "Elegant genuine leather handbag with spacious compartments.",
+      "price": 89.99,
+      "discount": 15,
+      "final_price": 76.49,
+      "rating": 4.4,
+      "in_stock": true,
+      "category": "Fashion",
+      "image_url": "https://picsum.photos/seed/leatherhandbag/800/600",
+      "image_alt": "Women's Leather Handbag",
+      "similar_products": [
+        "Tote Leather Bag",
+        "Crossbody Bag",
+        "Designer Shoulder Bag"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Stainless Steel Water Bottle",
+      "description": "Insulated water bottle keeps drinks cold for 24h or hot for 12h.",
+      "price": 24.99,
+      "discount": 0,
+      "final_price": 24.99,
+      "rating": 4.8,
+      "in_stock": true,
+      "category": "Home & Kitchen",
+      "image_url": "https://picsum.photos/seed/waterbottle/800/600",
+      "image_alt": "Stainless Steel Water Bottle",
+      "similar_products": [
+        "Sports Water Bottle",
+        "Hydration Flask",
+        "Eco-friendly Bottle"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Electric Kettle 1.7L",
+      "description": "Fast-boiling stainless steel kettle with auto shut-off function.",
+      "price": 39.99,
+      "discount": 10,
+      "final_price": 35.99,
+      "rating": 4.3,
+      "in_stock": false,
+      "category": "Home Appliances",
+      "image_url": "https://picsum.photos/seed/electrickettle/800/600",
+      "image_alt": "Electric Kettle 1.7L",
+      "similar_products": [
+        "Glass Electric Kettle",
+        "Compact Kettle",
+        "Multi-function Kettle"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Air Fryer XL",
+      "description": "Healthy cooking with little to no oil, 5.5L capacity, digital touch controls.",
+      "price": 129.99,
+      "discount": 25,
+      "final_price": 97.49,
+      "rating": 4.7,
+      "in_stock": true,
+      "category": "Home Appliances",
+      "image_url": "https://picsum.photos/seed/airfryer/800/600",
+      "image_alt": "Air Fryer XL",
+      "similar_products": [
+        "Compact Air Fryer",
+        "Dual Basket Air Fryer",
+        "Smart Air Fryer Pro"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Robot Vacuum Cleaner",
+      "description": "Smart robotic vacuum with WiFi app control, auto-recharge, and strong suction.",
+      "price": 249.99,
+      "discount": 20,
+      "final_price": 199.99,
+      "rating": 4.5,
+      "in_stock": false,
+      "category": "Home Appliances",
+      "image_url": "https://picsum.photos/seed/robotvacuum/800/600",
+      "image_alt": "Robot Vacuum Cleaner",
+      "similar_products": [
+        "Robot Mop",
+        "Advanced Vacuum Cleaner",
+        "2-in-1 Vacuum & Mop"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Portable Bluetooth Speaker",
+      "description": "Compact speaker with powerful sound, waterproof design, and 12h playtime.",
+      "price": 49.99,
+      "discount": 10,
+      "final_price": 44.99,
+      "rating": 4.6,
+      "in_stock": true,
+      "category": "Electronics",
+      "image_url": "https://picsum.photos/seed/bluetoothspeaker/800/600",
+      "image_alt": "Portable Bluetooth Speaker",
+      "similar_products": [
+        "Mini Bluetooth Speaker",
+        "Outdoor Speaker",
+        "Party Speaker Pro"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse with adjustable DPI and silent click.",
+      "price": 19.99,
+      "discount": 0,
+      "final_price": 19.99,
+      "rating": 4.2,
+      "in_stock": true,
+      "category": "Computers",
+      "image_url": "https://picsum.photos/seed/wirelessmouse/800/600",
+      "image_alt": "Wireless Mouse",
+      "similar_products": [
+        "Gaming Mouse",
+        "Rechargeable Wireless Mouse",
+        "Silent Optical Mouse"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Mechanical Keyboard RGB",
+      "description": "Mechanical gaming keyboard with customizable RGB lighting and blue switches.",
+      "price": 89.99,
+      "discount": 15,
+      "final_price": 76.49,
+      "rating": 4.7,
+      "in_stock": true,
+      "category": "Computers",
+      "image_url": "https://picsum.photos/seed/keyboard/800/600",
+      "image_alt": "Mechanical Keyboard RGB",
+      "similar_products": [
+        "Wireless Mechanical Keyboard",
+        "Compact 60% Keyboard",
+        "RGB Gaming Keyboard"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Men's Winter Jacket",
+      "description": "Warm, water-resistant winter jacket with detachable hood.",
+      "price": 119.99,
+      "discount": 20,
+      "final_price": 95.99,
+      "rating": 4.4,
+      "in_stock": true,
+      "category": "Fashion",
+      "image_url": "https://picsum.photos/seed/winterjacket/800/600",
+      "image_alt": "Men's Winter Jacket",
+      "similar_products": ["Men's Parka", "Puffer Jacket", "Windbreaker Jacket"]
+    },
+    {
+      "id": 15,
+      "name": "Women's Yoga Pants",
+      "description": "Comfortable and stretchy yoga pants made with breathable fabric.",
+      "price": 29.99,
+      "discount": 5,
+      "final_price": 28.49,
+      "rating": 4.5,
+      "in_stock": true,
+      "category": "Sportswear",
+      "image_url": "https://picsum.photos/seed/yogapants/800/600",
+      "image_alt": "Women's Yoga Pants",
+      "similar_products": [
+        "High-Waist Yoga Pants",
+        "Seamless Leggings",
+        "Sports Shorts"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Digital Camera DSLR 24MP",
+      "description": "Professional DSLR camera with 24MP sensor and 18-55mm lens kit.",
+      "price": 499.99,
+      "discount": 10,
+      "final_price": 449.99,
+      "rating": 4.6,
+      "in_stock": false,
+      "category": "Electronics",
+      "image_url": "https://picsum.photos/seed/dslrcamera/800/600",
+      "image_alt": "Digital Camera DSLR 24MP",
+      "similar_products": [
+        "Mirrorless Camera",
+        "Compact Digital Camera",
+        "DSLR Pro 30MP"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Tablet 10.1-inch",
+      "description": "Android tablet with 10.1-inch display, 64GB storage, and long battery life.",
+      "price": 229.99,
+      "discount": 15,
+      "final_price": 195.49,
+      "rating": 4.3,
+      "in_stock": true,
+      "category": "Electronics",
+      "image_url": "https://picsum.photos/seed/tablet/800/600",
+      "image_alt": "Tablet 10.1-inch",
+      "similar_products": [
+        "Tablet Mini 8-inch",
+        "Tablet Pro 12-inch",
+        "Kids Learning Tablet"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Smartphone X200",
+      "description": "Latest smartphone with AMOLED display, 128GB storage, and triple camera system.",
+      "price": 699.99,
+      "discount": 10,
+      "final_price": 629.99,
+      "rating": 4.7,
+      "in_stock": false,
+      "category": "Electronics",
+      "image_url": "https://picsum.photos/seed/smartphone/800/600",
+      "image_alt": "Smartphone X200",
+      "similar_products": [
+        "Smartphone Lite",
+        "Smartphone Pro Max",
+        "Budget Smartphone Y10"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Gaming Console Pro",
+      "description": "Next-gen gaming console with ultra-fast SSD and 4K gaming support.",
+      "price": 499.99,
+      "discount": 0,
+      "final_price": 499.99,
+      "rating": 4.8,
+      "in_stock": true,
+      "category": "Gaming",
+      "image_url": "https://picsum.photos/seed/gamingconsole/800/600",
+      "image_alt": "Gaming Console Pro",
+      "similar_products": [
+        "Gaming Console Lite",
+        "VR Headset",
+        "Handheld Gaming Device"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Smart Home Speaker",
+      "description": "Voice-controlled smart speaker with built-in virtual assistant and premium sound.",
+      "price": 129.99,
+      "discount": 15,
+      "final_price": 110.49,
+      "rating": 4.6,
+      "in_stock": true,
+      "category": "Smart Home",
+      "image_url": "https://picsum.photos/seed/smarthomespeaker/800/600",
+      "image_alt": "Smart Home Speaker",
+      "similar_products": [
+        "Smart Display",
+        "Mini Smart Speaker",
+        "Portable Smart Assistant"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Organic Green Tea Pack",
+      "description": "Pack of 100 organic green tea bags for a refreshing and healthy drink.",
+      "price": 14.99,
+      "discount": 10,
+      "final_price": 13.49,
+      "rating": 4.5,
+      "in_stock": true,
+      "category": "Daily Essentials",
+      "image_url": "https://picsum.photos/seed/greentea/800/600",
+      "image_alt": "Organic Green Tea Pack",
+      "similar_products": [
+        "Black Tea Pack",
+        "Herbal Tea Mix",
+        "Lemon Green Tea"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Toothpaste Whitening 150ml",
+      "description": "Whitening toothpaste with fluoride protection for strong and healthy teeth.",
+      "price": 4.99,
+      "discount": 0,
+      "final_price": 4.99,
+      "rating": 4.3,
+      "in_stock": true,
+      "category": "Daily Essentials",
+      "image_url": "https://picsum.photos/seed/toothpaste/800/600",
+      "image_alt": "Toothpaste Whitening 150ml",
+      "similar_products": [
+        "Herbal Toothpaste",
+        "Kids Toothpaste",
+        "Fresh Mint Toothpaste"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Pack of 12 Toilet Rolls",
+      "description": "Soft and strong toilet tissue pack with 3-ply layers.",
+      "price": 9.99,
+      "discount": 5,
+      "final_price": 9.49,
+      "rating": 4.6,
+      "in_stock": true,
+      "category": "Daily Essentials",
+      "image_url": "https://picsum.photos/seed/toiletpaper/800/600",
+      "image_alt": "Pack of 12 Toilet Rolls",
+      "similar_products": [
+        "Pack of 24 Toilet Rolls",
+        "Eco-friendly Toilet Paper",
+        "Paper Towels"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Hand Wash Liquid Soap 500ml",
+      "description": "Moisturizing hand wash liquid soap with antibacterial protection.",
+      "price": 6.99,
+      "discount": 15,
+      "final_price": 5.94,
+      "rating": 4.4,
+      "in_stock": true,
+      "category": "Daily Essentials",
+      "image_url": "https://picsum.photos/seed/liquidsoap/800/600",
+      "image_alt": "Hand Wash Liquid Soap 500ml",
+      "similar_products": [
+        "Foam Hand Wash",
+        "Herbal Liquid Soap",
+        "Hand Sanitizer"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Instant Coffee Jar 200g",
+      "description": "Rich flavor instant coffee for a quick energy boost.",
+      "price": 8.99,
+      "discount": 10,
+      "final_price": 8.09,
+      "rating": 4.7,
+      "in_stock": true,
+      "category": "Daily Essentials",
+      "image_url": "https://picsum.photos/seed/coffee/800/600",
+      "image_alt": "Instant Coffee Jar 200g",
+      "similar_products": [
+        "Espresso Coffee Powder",
+        "Organic Coffee Beans",
+        "Cappuccino Mix"
+      ]
+    }
+  ],
+
+  "categories": [
+    {
+      "id": 1,
+      "title": "Electronics",
+      "image_url": "https://picsum.photos/seed/smartphone/800/600"
+    },
+    {
+      "id": 2,
+      "title": "Computers",
+      "image_url": "https://picsum.photos/seed/laptop/800/600"
+    },
+    {
+      "id": 3,
+      "title": "Sportswear",
+      "image_url": "https://picsum.photos/seed/runningshoes/800/600"
+    },
+    {
+      "id": 4,
+      "title": "Fashion",
+      "image_url": "https://picsum.photos/seed/leatherhandbag/800/600"
+    },
+    {
+      "id": 5,
+      "title": "Home & Kitchen",
+      "image_url": "https://picsum.photos/seed/waterbottle/800/600"
+    },
+    {
+      "id": 6,
+      "title": "Home Appliances",
+      "image_url": "https://picsum.photos/seed/airfryer/800/600"
+    },
+    {
+      "id": 7,
+      "title": "Gaming",
+      "image_url": "https://picsum.photos/seed/gamingconsole/800/600"
+    },
+    {
+      "id": 8,
+      "title": "Smart Home",
+      "image_url": "https://picsum.photos/seed/smarthomespeaker/800/600"
+    },
+    {
+      "id": 9,
+      "title": "Daily Essentials",
+      "image_url": "https://picsum.photos/seed/dailyessentials/800/600"
+    }
+  ]
+}

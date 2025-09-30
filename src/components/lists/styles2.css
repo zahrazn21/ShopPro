@@ -1,0 +1,60 @@
+#app {
+  height: 100%;
+}
+
+
+
+.swiper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  border-radius: 20px;
+  background: #50e848;
+
+  
+  
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  /* background: #262d6f; */
+  border-radius: 20px;
+
+  /*Centerslidetextvertically*/display: flex;
+  justify-content: center;
+  align-items: center;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Size and color via CSS variables */
+:root {
+  --swiper-navigation-color: #4fc1f2;
+  --swiper-navigation-size: 70px;
+}
+
+/* OR fine-grained control using selectors */
+.swiper-button-next svg,
+.swiper-button-prev svg {
+  width: 70px;
+  height: 70px;
+  fill: #ff002f;
+  color: rgb(22, 172, 236);
+  border: 5px solid white;
+  background-color: rgb(234, 249, 255);
+  border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -moz-border-radius: 100%;
+  -ms-border-radius: 100%;
+  -o-border-radius: 100%;
+  padding: 20px;
+}
